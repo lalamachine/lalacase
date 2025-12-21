@@ -15,7 +15,13 @@ module grid() {
                                 for(x=[-18:6:18])
                                     translate([x,0])
                                         rotate(90)
-                                            circle(d=(6-1.6)*2/sqrt(3),$fn=6);
+                                            union() {
+                                                circle(d=(6-1.6)*2/sqrt(3),$fn=6);
+                                                for(a=[0:60:300])
+                                                    rotate(a)
+                                                        translate([(6-1.6)*2/sqrt(3)/2,0])
+                                                            circle(d=0.2,$fn=3);
+                                            }
                 }
             }
         linear_extrude(3)
