@@ -4,6 +4,7 @@ $fn=64;
 
 repro_pos=[-15,0];
 rotary_pos=[25,0];
+light_pos=[82/2-21,20-68/2];
 
 module front() {
     difference() {
@@ -49,6 +50,12 @@ module front() {
                         translate([0,-6])
                             circle(d=2);
                     }
+            translate(light_pos)
+                linear_extrude(4)
+                    difference() {
+                        circle(d=4.2+3.2);
+                        circle(d=4.2);
+                    }
         }
         screw_pos()
             screw_hole(4);
@@ -56,6 +63,8 @@ module front() {
             cylinder(d=36,h=2);
         translate(rotary_pos)
             cylinder(d=7,h=9.4);
+        translate(light_pos)
+            cylinder(d=2.2,h=2);
     }
 }
 
