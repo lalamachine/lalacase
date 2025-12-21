@@ -13,7 +13,7 @@ module separator() {
                         card_cutout();
                     board();
                 }
-            linear_extrude(9)
+            linear_extrude(8.8)
                 difference() {
                     translate([29,-5])
                         square([14,19.8+2*0.2+1.6],center=true);
