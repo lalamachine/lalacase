@@ -62,7 +62,7 @@ module front() {
         translate(repro_pos)
             cylinder(d=36,h=2);
         translate(rotary_pos)
-            cylinder(d=7,h=9.4);
+            cylinder(d=7,h=4);
         translate(light_pos)
             cylinder(d=2.2,h=2);
     }
