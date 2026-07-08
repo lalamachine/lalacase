@@ -10,12 +10,10 @@ module holder() {
             linear_extrude(2)
                 difference() {
                     union() {
-                        for(x=halves(75))
-                            translate([x,0])
-                                hull()
-                                    for(y=halves(61))
-                                        translate([0,y])
-                                            circle(d=3.2+3.2);
+                        screw_pos_x()
+                            hull()
+                                screw_pos_y()
+                                    circle(d=3.2+3.2);
                         difference() {
                             square([75,24],center=true);
                             square([75,14],center=true);

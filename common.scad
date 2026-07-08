@@ -11,11 +11,22 @@ module lift(z) {
         children();
 }
 
-module screw_pos() {
+module screw_pos_x() {
     for(x=halves(75))
-        for(y=halves(61))
-            translate([x,y,0])
-                children();
+        translate([x,0,0])
+            children();
+}
+
+module screw_pos_y() {
+    for(y=halves(61))
+        translate([0,y,0])
+            children();
+}
+
+module screw_pos() {
+    screw_pos_x()
+        screw_pos_y()
+            children();
 }
 
 module base() {
