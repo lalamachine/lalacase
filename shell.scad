@@ -20,11 +20,11 @@ module shell() {
                         rotate([0,-90,0])
                             linear_extrude(2)
                                 union() {
-                                    translate([3.2,68/2-15.3])
-                                        square([2,12],center=true);
-                                    translate([3,68/2-30.9])
-                                        square([3.4,8],center=true);
-                                    translate([-4,18])
+                                    translate([3,68/2-15.3])
+                                        square([1.6,12],center=true);
+                                    translate([2.8,68/2-30.9])
+                                        square([3,8],center=true);
+                                    translate([-4.4,18])
                                         square([4,11],center=true);
                                 }
                     for(y=[13.5,23.8])
